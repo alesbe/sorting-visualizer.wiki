@@ -8,14 +8,14 @@ The best way to learn something it's by example, so let's see how a bubble sort 
 
 ### Add the new function to `SortAlgorithms.h` and `SortAlgorithms.cpp`
 First, let's do the declaration in `SortAlgorithms.h`
-```
+```cpp
 namespace algo {
 	int bubbleSort(std::vector<Sortable>& sortElements, int timeSleep); // Our new algorithm
 }
 ```
 
 And now, let's declare the function in `SortAlgorithms.cpp`
-```
+```cpp
 int algo::bubbleSort(std::vector<Sortable>& sortElements, int timeSleep) {
 	return 0;
 }
@@ -25,7 +25,7 @@ As you can see, every function takes a reference to the vector that is going to 
 
 ### Add a new switch case to `SortController::startSort()`
 When the user starts the sorting process, `startSort()` it's called, and depending on the `sortType` it's going to execute one algorithm or another, so we are going to make a new switch case for our new algorithm, just go to `SortController.cpp` and add a new one just before default case:
-```
+```cpp
 
 void SortController::startSort(int sortType) {
 	while (!isSorted())
@@ -47,7 +47,7 @@ As you can see, we add the function return to `numOfComparisons`. When the array
 
 ### Add a new switch case to `Utils::getSortType()`
 And last but not least, we are going to add our new sortType to `getSortType()`, this function is used to translate the `sortType` int, to the real sort type, formated in a string. Go to `Utils.cpp` and add your new algorythm:
-```
+```cpp
 std::string Utils::getSortType(int sortType) {
 	switch (sortType)
 	{
@@ -127,7 +127,7 @@ return numComparisons
 ### Example
 Let's see how our bubble sort function ends up!
 
-```
+```cpp
 int algo::bubbleSort(std::vector<Sortable>& sortElements, int timeSleep) {
 	// This is the value that we increment and return
 	int numOfComparisons = 0; 
