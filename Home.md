@@ -2,5 +2,5 @@
 If you're reading this, thank you for being interested in this project! Here you can find all the info to make your own contribution, don't be shy, all help it's appreciated. If it's your first contribution, check [this guide](https://www.firsttimersonly.com/).
 
 # Index
-
+- [Code Structure](https://github.com/alesbe/sorting-visualizer/wiki/Code-structure)
 - [How to add a new sorting algorithm](https://github.com/alesbe/sorting-visualizer/wiki/How-to-add-a-new-sorting-algorithm)
