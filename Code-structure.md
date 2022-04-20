@@ -7,7 +7,7 @@ I'll explain what each file does before going into details. At this moment, each
 
 - **`main.cpp`**: Main function and the main loop.
 - **`SortController.h / SortController.cpp`**: Class to manage the vector that will be sorted and the methods related to it.
-- **`Sortable.h / Sortable.cpp`**: Class to create the objects that will be inside the sorting array.
+- **`Sortable.h / Sortable.cpp`**: Class to create the objects that will compose the sorting array.
 - **`SortAlgorithms.h / SortAlgorithms.cpp`**: Sorting algorithms.
 - **`Utils.h / Utils.cpp`**: Utility functions.
 
