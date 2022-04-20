@@ -76,7 +76,7 @@ All the logic will be inside our function, the one that we defined in `SortingAl
 ### Sorting
 Before proceding, you need to know that the function it's looped inside `SortController::startSort()` until the vector is sorted, do you don't need to define a `while` loop inside the function to check if is sorted.
 
-The sorting process _per se_, it's different for every sorting algorithm. Each element of the vector contains a `value` int attached to it, that helps us to make the process easier, but be carefull! We dont want to swap the values of the elements, we want to swap the element position inside the vector, swapping the values would not do anything.
+The sorting process _per se_, it's different for every sorting algorithm. Each element of the vector contains a `value` attached to it, that helps us to make the process easier, but be carefull! We dont want to swap the values of the elements, we want to swap the element position inside the vector, swapping the values would not do anything.
 
 If your algorithm uses swapping, I made a function to make everything easier, it manages the swapping and also the color changing too, so you just need to call the function when necessary and increment `numOfComparisons` on each comparison. The function is defined in the same file but in a different namespace, so you dont need to import anything, just call the function like this:
 
