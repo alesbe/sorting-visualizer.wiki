@@ -111,7 +111,7 @@ Let's define an `int` variable just at the start of our function, and we'll incr
 
 Here is a pseudo-code example:
 
-´´´
+```
 int myCoolAlgoritm(Vector<elements>& vector, int timeSleep) {
 	int numComparisons;
 
@@ -122,7 +122,7 @@ int myCoolAlgoritm(Vector<elements>& vector, int timeSleep) {
 
 return numComparisons
 }
-´´´
+```
 
 ### Example
 Let's see how our bubble sort function ends up!
