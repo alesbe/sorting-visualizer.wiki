@@ -10,11 +10,12 @@ If you want to add a new sorting algorithm [here](https://github.com/alesbe/sort
 - **`Utils.h / Utils.cpp`**: Utility functions.
 
 ## Threads
-The visualizer runs in two different threads, one that sorts the visualizer and the main one, that draws the elements on screen, that way the program runs smooth and non-blocking!
+The visualizer runs in two different threads, one that sorts the vector and the main one, that draws the elements on screen, that way the program runs smooth and non-blocking!
 
 The sorting thread is started in detached mode in `main.cpp`:
-```
+```cpp
 sortingThread = std::thread(&SortController::startSort, &sortController, sortType);
 ```
+It runs the `startSort()` function, and finishes when the vector is sorted or the algorithm is manually stopped.
 
 **🚧 Wiki page not finished, come back later! 🚧**
