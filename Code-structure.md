@@ -1,14 +1,20 @@
-The source code it's easy to understand and lightweight, but I'll explain in detail each part of the project in case that you want to contribute!
+The source code it's easy to understand and lightweight! Here you'll find a summary about how the project is structured, but every `.cpp` file contains comments and explanations of each functions. All the source code is located in the `/src` directory.
 
 If you want to add a new sorting algorithm [here](https://github.com/alesbe/sorting-visualizer/wiki/How-to-add-a-new-sorting-algorithm) you can find a wiki page that explains that without needing to understand the whole code base. Let's dive in!
 
 ## Summary
-I'll explain what each file does before going into details. At this moment, each file contains a header file (ended .h), containing the declarations, and another file (ended .cpp), containing the definitions.
-
-- **`main.cpp`**: Main function and the main loop.
+- **`main.cpp`**: Main function containing the main loop.
 - **`SortController.h / SortController.cpp`**: Class to manage the vector that will be sorted and the methods related to it.
-- **`Sortable.h / Sortable.cpp`**: Class to create the objects that will compose the sorting array.
+- **`Sortable.h / Sortable.cpp`**: Class to create the objects that will compose the vector (managed by `SortController`).
 - **`SortAlgorithms.h / SortAlgorithms.cpp`**: Sorting algorithms.
 - **`Utils.h / Utils.cpp`**: Utility functions.
+
+## Threads
+The visualizer runs in two different threads, one that sorts the visualizer and the main one, that draws the elements on screen, that way the program runs smooth and non-blocking!
+
+The sorting thread is started in detached mode in `main.cpp`:
+```
+sortingThread = std::thread(&SortController::startSort, &sortController, sortType);
+```
 
 **🚧 Wiki page not finished, come back later! 🚧**
