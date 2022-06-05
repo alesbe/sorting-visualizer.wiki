@@ -1,16 +1,16 @@
 ## Indentation
-The project uses 4-space **tabs** instead of **spaces**.
+- Use 4-space **tabs** instead of **spaces**.
 ```cpp
 // ❌ Use 4 spaces or more
-    int 4-spaces;
-      int 6-spaces;
+    int fourSpaces;
+      int sixSpaces;
 
 // ✅ Use 4 spaces tabs
-	int 4-spaces-tab;
+	int fourSpacesTab;
 ```
 
 ## Variables
-Try to use descriptive names using camelCase, don't need to be too verbose, just make sure that the name is understandable. You can use short names for loops.
+- Use descriptive names using camelCase, don't need to be too verbose, just make sure that the name is understandable. You can use short names for loops.
 
 ```cpp
 // ❌ Use wrong names
