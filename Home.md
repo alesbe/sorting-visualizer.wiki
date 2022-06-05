@@ -3,4 +3,5 @@ If you're reading this, thank you for being interested in this project! Here you
 
 # Index
 - [Code Structure](https://github.com/alesbe/sorting-visualizer/wiki/Code-structure)
+- [Code Style](https://github.com/alesbe/sorting-visualizer/wiki/Code-Style)
 - [How to add a new sorting algorithm](https://github.com/alesbe/sorting-visualizer/wiki/How-to-add-a-new-sorting-algorithm)
